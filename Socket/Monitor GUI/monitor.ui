@@ -1,0 +1,680 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>947</width>
+    <height>508</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QHBoxLayout" name="horizontalLayout_2">
+    <property name="spacing">
+     <number>0</number>
+    </property>
+    <property name="leftMargin">
+     <number>0</number>
+    </property>
+    <property name="topMargin">
+     <number>0</number>
+    </property>
+    <property name="rightMargin">
+     <number>0</number>
+    </property>
+    <property name="bottomMargin">
+     <number>0</number>
+    </property>
+    <item>
+     <widget class="QFrame" name="main_frame">
+      <property name="styleSheet">
+       <string notr="true">background-color: #333333;</string>
+      </property>
+      <property name="frameShape">
+       <enum>QFrame::StyledPanel</enum>
+      </property>
+      <property name="frameShadow">
+       <enum>QFrame::Raised</enum>
+      </property>
+      <layout class="QVBoxLayout" name="verticalLayout_2">
+       <property name="spacing">
+        <number>6</number>
+       </property>
+       <property name="leftMargin">
+        <number>0</number>
+       </property>
+       <property name="topMargin">
+        <number>0</number>
+       </property>
+       <property name="rightMargin">
+        <number>0</number>
+       </property>
+       <property name="bottomMargin">
+        <number>0</number>
+       </property>
+       <item>
+        <widget class="QFrame" name="main_header">
+         <property name="minimumSize">
+          <size>
+           <width>800</width>
+           <height>100</height>
+          </size>
+         </property>
+         <property name="maximumSize">
+          <size>
+           <width>16777215</width>
+           <height>120</height>
+          </size>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">background-color: #1B1919;</string>
+         </property>
+         <property name="frameShape">
+          <enum>QFrame::StyledPanel</enum>
+         </property>
+         <property name="frameShadow">
+          <enum>QFrame::Raised</enum>
+         </property>
+         <layout class="QVBoxLayout" name="verticalLayout_4">
+          <property name="spacing">
+           <number>0</number>
+          </property>
+          <property name="leftMargin">
+           <number>0</number>
+          </property>
+          <property name="topMargin">
+           <number>0</number>
+          </property>
+          <property name="rightMargin">
+           <number>0</number>
+          </property>
+          <property name="bottomMargin">
+           <number>0</number>
+          </property>
+          <item>
+           <layout class="QHBoxLayout" name="header_1" stretch="1,2,1">
+            <property name="spacing">
+             <number>0</number>
+            </property>
+            <item>
+             <layout class="QVBoxLayout" name="logo_container">
+              <property name="spacing">
+               <number>6</number>
+              </property>
+              <property name="leftMargin">
+               <number>9</number>
+              </property>
+              <property name="topMargin">
+               <number>9</number>
+              </property>
+              <property name="rightMargin">
+               <number>9</number>
+              </property>
+              <property name="bottomMargin">
+               <number>9</number>
+              </property>
+              <item>
+               <widget class="QLabel" name="logo_label">
+                <property name="minimumSize">
+                 <size>
+                  <width>210</width>
+                  <height>0</height>
+                 </size>
+                </property>
+                <property name="maximumSize">
+                 <size>
+                  <width>400</width>
+                  <height>16777215</height>
+                 </size>
+                </property>
+                <property name="text">
+                 <string/>
+                </property>
+                <property name="pixmap">
+                 <pixmap>../../../../home/colmena-mission/Downloads/Example/img/LINX_logo.png</pixmap>
+                </property>
+                <property name="scaledContents">
+                 <bool>true</bool>
+                </property>
+                <property name="alignment">
+                 <set>Qt::AlignCenter</set>
+                </property>
+               </widget>
+              </item>
+             </layout>
+            </item>
+            <item>
+             <layout class="QVBoxLayout" name="localtime_layout">
+              <property name="spacing">
+               <number>0</number>
+              </property>
+              <property name="topMargin">
+               <number>0</number>
+              </property>
+              <item>
+               <widget class="QLabel" name="date_label">
+                <property name="minimumSize">
+                 <size>
+                  <width>0</width>
+                  <height>0</height>
+                 </size>
+                </property>
+                <property name="maximumSize">
+                 <size>
+                  <width>16777215</width>
+                  <height>20</height>
+                 </size>
+                </property>
+                <property name="styleSheet">
+                 <string notr="true">color: #B2B0AD;
+font-size: 11px;
+font-weight: 500;</string>
+                </property>
+                <property name="text">
+                 <string>22.02.2024</string>
+                </property>
+                <property name="alignment">
+                 <set>Qt::AlignHCenter|Qt::AlignTop</set>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QLabel" name="time_label">
+                <property name="maximumSize">
+                 <size>
+                  <width>16777215</width>
+                  <height>16777215</height>
+                 </size>
+                </property>
+                <property name="styleSheet">
+                 <string notr="true">color: #B2B0AD;
+font-size: 11px;
+font-weight: 500;</string>
+                </property>
+                <property name="text">
+                 <string>06:37:23.581</string>
+                </property>
+                <property name="alignment">
+                 <set>Qt::AlignHCenter|Qt::AlignTop</set>
+                </property>
+               </widget>
+              </item>
+             </layout>
+            </item>
+            <item>
+             <layout class="QVBoxLayout" name="data_layout">
+              <property name="spacing">
+               <number>0</number>
+              </property>
+              <item>
+               <widget class="QLabel" name="name_label">
+                <property name="styleSheet">
+                 <string notr="true">color: #B2B0AD;
+font-size: 11px;
+font-weight: 500;</string>
+                </property>
+                <property name="text">
+                 <string>Misión Análoga</string>
+                </property>
+                <property name="alignment">
+                 <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QLabel" name="model_label">
+                <property name="styleSheet">
+                 <string notr="true">color: #B2B0AD;
+font-size: 11px;
+font-weight: 500;</string>
+                </property>
+                <property name="text">
+                 <string>Fundación Espacial</string>
+                </property>
+                <property name="alignment">
+                 <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QLabel" name="fnum_label">
+                <property name="styleSheet">
+                 <string notr="true">color: #B2B0AD;
+font-size: 11px;
+font-weight: 500;</string>
+                </property>
+                <property name="text">
+                 <string>Katya Echazarreta</string>
+                </property>
+                <property name="alignment">
+                 <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+                </property>
+               </widget>
+              </item>
+             </layout>
+            </item>
+           </layout>
+          </item>
+          <item>
+           <layout class="QHBoxLayout" name="header_2">
+            <item>
+             <widget class="QLabel" name="hms_label">
+              <property name="layoutDirection">
+               <enum>Qt::LeftToRight</enum>
+              </property>
+              <property name="styleSheet">
+               <string notr="true">color: #FFFFFF;
+font-family: Calibri, sans-serif;
+font-size: 24px;
+padding: 2px;</string>
+              </property>
+              <property name="text">
+               <string>06:37:23</string>
+              </property>
+              <property name="alignment">
+               <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+              </property>
+             </widget>
+            </item>
+           </layout>
+          </item>
+         </layout>
+        </widget>
+       </item>
+       <item>
+        <widget class="QTabWidget" name="tab_widget">
+         <property name="minimumSize">
+          <size>
+           <width>0</width>
+           <height>400</height>
+          </size>
+         </property>
+         <property name="layoutDirection">
+          <enum>Qt::LeftToRight</enum>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">background-color: #FFC501;
+border: none;
+font-family: Arial, sans-serif;
+font-size: 16px;
+font-weight: 700;</string>
+         </property>
+         <property name="tabPosition">
+          <enum>QTabWidget::North</enum>
+         </property>
+         <property name="tabShape">
+          <enum>QTabWidget::Rounded</enum>
+         </property>
+         <property name="currentIndex">
+          <number>0</number>
+         </property>
+         <widget class="QWidget" name="tab_1">
+          <attribute name="title">
+           <string>Principal</string>
+          </attribute>
+          <layout class="QVBoxLayout" name="verticalLayout_3">
+           <item>
+            <widget class="QFrame" name="page_1">
+             <property name="minimumSize">
+              <size>
+               <width>0</width>
+               <height>0</height>
+              </size>
+             </property>
+             <property name="frameShape">
+              <enum>QFrame::StyledPanel</enum>
+             </property>
+             <property name="frameShadow">
+              <enum>QFrame::Raised</enum>
+             </property>
+             <layout class="QHBoxLayout" name="horizontalLayout" stretch="2,1">
+              <item>
+               <widget class="QFrame" name="frame_2">
+                <property name="styleSheet">
+                 <string notr="true">background-color: #222222;
+border: 2px solid #FFFFFF;
+border-radius: 8px;</string>
+                </property>
+                <property name="frameShape">
+                 <enum>QFrame::StyledPanel</enum>
+                </property>
+                <property name="frameShadow">
+                 <enum>QFrame::Raised</enum>
+                </property>
+                <layout class="QVBoxLayout" name="verticalLayout_6">
+                 <item>
+                  <layout class="QVBoxLayout" name="layout_v1">
+                   <item>
+                    <widget class="QLabel" name="statbat_label">
+                     <property name="styleSheet">
+                      <string notr="true">color: #999999;
+padding: 1px;
+border: none;
+font-family: Roboto;
+font-size: 14px;
+</string>
+                     </property>
+                     <property name="text">
+                      <string>Acelerómetro</string>
+                     </property>
+                    </widget>
+                   </item>
+                   <item>
+                    <widget class="QLabel" name="statbat_value">
+                     <property name="styleSheet">
+                      <string notr="true">color: #FFFFFF;
+padding: 5px;
+border: none;
+font-family: Calibri, sans-serif;
+font-size: 32px;
+</string>
+                     </property>
+                     <property name="text">
+                      <string>x = 0.0  y = 0.0  z = 9.81</string>
+                     </property>
+                    </widget>
+                   </item>
+                  </layout>
+                 </item>
+                 <item>
+                  <layout class="QVBoxLayout" name="layout_v2">
+                   <item>
+                    <widget class="QLabel" name="remcapacity_label">
+                     <property name="styleSheet">
+                      <string notr="true">color: #999999;
+padding: 1px;
+border: none;
+font-family: Roboto;
+font-size: 14px;
+</string>
+                     </property>
+                     <property name="text">
+                      <string>Giroscopio</string>
+                     </property>
+                    </widget>
+                   </item>
+                   <item>
+                    <widget class="QLabel" name="remcapacity_value">
+                     <property name="styleSheet">
+                      <string notr="true">color: #FFFFFF;
+padding: 5px;
+border: none;
+font-family: Calibri, sans-serif;
+font-size: 32px;
+</string>
+                     </property>
+                     <property name="text">
+                      <string>Roll = 0.0  Pitch = 0.0  Yaw = 0.0</string>
+                     </property>
+                    </widget>
+                   </item>
+                  </layout>
+                 </item>
+                 <item>
+                  <layout class="QHBoxLayout" name="layout_h1">
+                   <item>
+                    <layout class="QVBoxLayout" name="layout_v3">
+                     <item>
+                      <widget class="QLabel" name="voc_label">
+                       <property name="styleSheet">
+                        <string notr="true">color: #999999;
+padding: 1px;
+border: none;
+font-family: Roboto;
+font-size: 14px;
+</string>
+                       </property>
+                       <property name="text">
+                        <string>Temperatura:</string>
+                       </property>
+                      </widget>
+                     </item>
+                     <item>
+                      <widget class="QLabel" name="voc_value">
+                       <property name="styleSheet">
+                        <string notr="true">color: #FFFFFF;
+padding: 5px;
+border: none;
+font-family: Calibri, sans-serif;
+font-size: 32px;
+</string>
+                       </property>
+                       <property name="text">
+                        <string>23.0 °C</string>
+                       </property>
+                      </widget>
+                     </item>
+                    </layout>
+                   </item>
+                   <item>
+                    <layout class="QVBoxLayout" name="layout_v4">
+                     <item>
+                      <widget class="QLabel" name="vt_label">
+                       <property name="styleSheet">
+                        <string notr="true">color: #999999;
+padding: 1px;
+border: none;
+font-family: Roboto;
+font-size: 14px;
+</string>
+                       </property>
+                       <property name="text">
+                        <string>Humedad:</string>
+                       </property>
+                      </widget>
+                     </item>
+                     <item>
+                      <widget class="QLabel" name="vt_value">
+                       <property name="styleSheet">
+                        <string notr="true">color: #FFFFFF;
+padding: 5px;
+border: none;
+font-family: Calibri, sans-serif;
+font-size: 32px;
+</string>
+                       </property>
+                       <property name="text">
+                        <string>60%</string>
+                       </property>
+                      </widget>
+                     </item>
+                    </layout>
+                   </item>
+                  </layout>
+                 </item>
+                 <item>
+                  <layout class="QHBoxLayout" name="layout_h2">
+                   <item>
+                    <layout class="QVBoxLayout" name="layout_v5">
+                     <item>
+                      <widget class="QLabel" name="esr_label">
+                       <property name="styleSheet">
+                        <string notr="true">color: #999999;
+padding: 1px;
+border: none;
+font-family: Roboto;
+font-size: 14px;
+</string>
+                       </property>
+                       <property name="text">
+                        <string>Latitud:</string>
+                       </property>
+                      </widget>
+                     </item>
+                     <item>
+                      <widget class="QLabel" name="esr_value">
+                       <property name="styleSheet">
+                        <string notr="true">color: #FFFFFF;
+padding: 5px;
+border: none;
+font-family: Calibri, sans-serif;
+font-size: 32px;
+</string>
+                       </property>
+                       <property name="text">
+                        <string>0.0</string>
+                       </property>
+                      </widget>
+                     </item>
+                    </layout>
+                   </item>
+                   <item>
+                    <layout class="QVBoxLayout" name="layout_v6">
+                     <item>
+                      <widget class="QLabel" name="current_label">
+                       <property name="styleSheet">
+                        <string notr="true">color: #999999;
+padding: 1px;
+border: none;
+font-family: Roboto;
+font-size: 14px;
+</string>
+                       </property>
+                       <property name="text">
+                        <string>Longitud:</string>
+                       </property>
+                      </widget>
+                     </item>
+                     <item>
+                      <widget class="QLabel" name="current_value">
+                       <property name="styleSheet">
+                        <string notr="true">color: #FFFFFF;
+padding: 5px;
+border: none;
+font-family: Calibri, sans-serif;
+font-size: 32px;
+</string>
+                       </property>
+                       <property name="text">
+                        <string>0.0</string>
+                       </property>
+                      </widget>
+                     </item>
+                    </layout>
+                   </item>
+                  </layout>
+                 </item>
+                </layout>
+               </widget>
+              </item>
+              <item>
+               <widget class="QFrame" name="frame_3">
+                <property name="styleSheet">
+                 <string notr="true">background-color: #222222;
+border: 2px solid #FFFFFF;
+border-radius: 8px;
+</string>
+                </property>
+                <property name="frameShape">
+                 <enum>QFrame::StyledPanel</enum>
+                </property>
+                <property name="frameShadow">
+                 <enum>QFrame::Raised</enum>
+                </property>
+                <layout class="QVBoxLayout" name="verticalLayout_18">
+                 <item>
+                  <layout class="QVBoxLayout" name="layout_v7">
+                   <item>
+                    <widget class="QLabel" name="batmodel_label">
+                     <property name="styleSheet">
+                      <string notr="true">color: #FFFFFF;
+padding: 1px;
+border: none;
+font-family: Roboto;
+font-size: 18px;
+</string>
+                     </property>
+                     <property name="text">
+                      <string>Modelo:</string>
+                     </property>
+                    </widget>
+                   </item>
+                   <item>
+                    <widget class="QLineEdit" name="batmodel_value">
+                     <property name="styleSheet">
+                      <string notr="true">background-color: #505D58;
+border-radius: none;
+color: #FFFFFF;
+padding: 18px;
+border: none;
+font-family: Calibri, sans-serif;
+font-size: 22px;
+</string>
+                     </property>
+                     <property name="text">
+                      <string>CanSat V1</string>
+                     </property>
+                     <property name="alignment">
+                      <set>Qt::AlignCenter</set>
+                     </property>
+                    </widget>
+                   </item>
+                  </layout>
+                 </item>
+                 <item>
+                  <layout class="QVBoxLayout" name="layout_v8">
+                   <item>
+                    <widget class="QLabel" name="batcapacity_label">
+                     <property name="styleSheet">
+                      <string notr="true">color: #FFFFFF;
+padding: 1px;
+border: none;
+font-family: Roboto;
+font-size: 18px;
+</string>
+                     </property>
+                     <property name="text">
+                      <string>Misión:</string>
+                     </property>
+                    </widget>
+                   </item>
+                   <item>
+                    <widget class="QLineEdit" name="batcapacity_value">
+                     <property name="styleSheet">
+                      <string notr="true">background-color: #505D58;
+border-radius: none;
+color: #FFFFFF;
+padding: 18px;
+border: none;
+font-family: Calibri, sans-serif;
+font-size: 22px;</string>
+                     </property>
+                     <property name="text">
+                      <string>Código Europa</string>
+                     </property>
+                     <property name="alignment">
+                      <set>Qt::AlignCenter</set>
+                     </property>
+                    </widget>
+                   </item>
+                  </layout>
+                 </item>
+                </layout>
+               </widget>
+              </item>
+             </layout>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+         <widget class="QWidget" name="tab_2">
+          <attribute name="title">
+           <string>Gráfica</string>
+          </attribute>
+         </widget>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
